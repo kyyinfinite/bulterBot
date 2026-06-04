@@ -1,0 +1,6 @@
+database/
+*.db
+*.db-shm
+*.db-wal
+.env
+config.js

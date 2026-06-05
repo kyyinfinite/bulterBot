@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,30:0d1117,60:1a0a2e,100:000000&height=250&section=header&text=𝐁𝐔𝐋𝐓𝐄𝐑𝐁𝐎𝐓&fontSize=80&fontColor=00d4ff&fontAlignY=45&desc=⚡%20WhatsApp%20Bot%20Multi-Device%20%7C%20Powered%20by%20Groq%20AI%20⚡&descSize=17&descAlignY=68&descAlign=50&animation=scaleIn&stroke=7c3aed&strokeWidth=2" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=18&duration=2500&pause=800&color=00D4FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=45&lines=🤖+Multi-Device+WhatsApp+Bot+berbasis+Baileys;🧠+Groq+AI+%7C+OpenAI+%7C+Gemini+%7C+DeepSeek+Integration;🛡️+Advanced+Security+%7C+Firewall+%7C+Anti-Raid;💎+Premium+System+%7C+Auto+Invoice+%7C+Payment+Gateway;🎨+Canvas+Generator+%7C+Welcome+Card+%7C+Sticker+Maker;⚡+500%2B+Commands+%7C+Free+%26+Open+Source+Forever" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=800&size=18&duration=2500&pause=800&color=00D4FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=45&lines=🤖+Multi-Device+WhatsApp+Bot+berbasis+Baileys;🧠+Groq+AI+%7C+OpenAI+%7C+Gemini+%7C+DeepSeek+Integration;🛡️+Advanced+Security+%7C+Firewall+%7C+Anti-Raid;💎+Premium+System+%7C+Auto+Invoice+%7C+Payment+Gateway;🎨+Canvas+Generator+%7C+Welcome+Card+%7C+Sticker+Maker;⚡+500%2B+Commands+%7C+Free+%26+Open+Source+Forever" alt="Typing SVG" />
 
 <br/>
 
@@ -44,7 +44,7 @@
 
 ## 📖 Tentang BulterBot
 
-<img align="right" width="200" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg"/>
+
 
 **BulterBot** adalah WhatsApp bot multi-device berfitur lengkap yang dibangun di atas [Baileys](https://github.com/whiskeysockets/baileys). Bot ini mengintegrasikan berbagai model AI terkini, sistem keamanan canggih, canvas image generator, sistem premium dengan payment gateway, dan ratusan plugin siap pakai.
 
@@ -136,7 +136,7 @@ Script ini **100% GRATIS** dan didistribusikan untuk komunitas. Dikembangkan den
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nodejs,js,sqlite,git,github,linux&theme=dark&perline=6"/>
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,javascript,sqlite,git,github,linux&theme=dark"/>
 
 </div>
 
